@@ -2,3 +2,9 @@
 - CSS anchor 
 - CSS `calc()` divide by units
 - DOM moveBefore
+- [CSS Paint API](https://developer.mozilla.org/en-US/docs/Web/API/CSS_Painting_API)
+- [offsetParent](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/offsetParent)
+- [isolation](https://developer.mozilla.org/en-US/docs/Web/CSS/isolation)
+- [Geometry Interfaces API](https://developer.mozilla.org/en-US/docs/Web/API/Geometry_interfaces)
+- [CSS Typed OM API](https://developer.mozilla.org/en-US/docs/Web/API/CSS_Typed_OM_API)
+- [Range API](https://developer.mozilla.org/en-US/docs/Web/API/Range)
