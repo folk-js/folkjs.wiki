@@ -4,6 +4,10 @@
 - [Jade infinite canvas](https://dragonman225.js.org/jade.html)
 - [Web Tiles](https://berjon.com/web-tiles/)
 
+**Research**
+- [hypergraph vis survey paper](https://arxiv.org/pdf/2107.13936)
+- [Fitts Law](https://en.wikipedia.org/wiki/Fitts%27s_law)
+
 **Misc**
 - [2d fisheye](https://x.com/Wattenberger/status/1857498837331620037) 
 - [hypernav](http://ianhenderson.org/hypernav.html) 
