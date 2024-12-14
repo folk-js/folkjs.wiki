@@ -9,10 +9,6 @@ words: mundane, infrastructural, invisible
 
 - https://ishoudinireadyyet.com/
 
-
-people:
-- https://berjon.com/web-tiles/
-
 need to really really think about mobile, more than just different UI on top of the same canvas
 
 - graph layout
