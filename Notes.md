@@ -1,8 +1,6 @@
 - need to really really think about mobile, more than just different UI on top of the same canvas
 
 - graph layout
-- fix resizing
-- 'negative' resizing
 - multiplayer DOM sync
 - saving/loading
 - tools
@@ -13,14 +11,10 @@
 - multi-modal file system
 - graph layouts
 - hyper-edge layouts
-- proximity event primitives
 - shape SVG path and vertices API
   - collision detection
   - gravity and other physics
 - should arrows be absolutely positioned on the body or the offsetParent
-
-- propagators syntax
-- JS syntax highlighting font
 
 - pan
 - zoom
