@@ -13,3 +13,4 @@ Keeping track of upcoming, new, and old browser standards to use
 - [CSS Typed OM API](https://developer.mozilla.org/en-US/docs/Web/API/CSS_Typed_OM_API)
 - [Range API](https://developer.mozilla.org/en-US/docs/Web/API/Range)
 - [shaders in plain html with svg filters](https://x.com/shuding_/status/1852823881972597064)
+- view transitions 
