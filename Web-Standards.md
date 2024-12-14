@@ -3,6 +3,7 @@
 - CSS `calc()` divide by units
 - DOM moveBefore
 - [CSS Paint API](https://developer.mozilla.org/en-US/docs/Web/API/CSS_Painting_API)
+- [CSS Houdini API](https://developer.mozilla.org/en-US/docs/Web/API/Houdini_APIs)
 - [offsetParent](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/offsetParent)
 - [isolation](https://developer.mozilla.org/en-US/docs/Web/CSS/isolation)
 - [Geometry Interfaces API](https://developer.mozilla.org/en-US/docs/Web/API/Geometry_interfaces)
