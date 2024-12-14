@@ -5,6 +5,6 @@
 - [Web Tiles](https://berjon.com/web-tiles/)
 
 **Misc**
-- 2d fisheye https://x.com/Wattenberger/status/1857498837331620037
-- hypernav http://ianhenderson.org/hypernav.html
-- proximity connections https://x.com/KennedyRichard/status/1824197928040173783
+- [2d fisheye](https://x.com/Wattenberger/status/1857498837331620037) 
+- [hypernav](http://ianhenderson.org/hypernav.html) 
+- [proximity connections with hands](https://x.com/KennedyRichard/status/1824197928040173783) 
