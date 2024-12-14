@@ -37,3 +37,10 @@
 - what new primitives are out there for spaces? ones that let us do things like polar coordinates, fisheye/parabolic
 - how can spaces/shapes be related to one another?
 - fuzzy connectors
+
+...
+
+- superceding iframe security model/single origin/document-based security
+- direct manipulation, geometry, collaboration, "canvas stuff" as native web stuff
+- decomposing and composting the web & the app model of software, as a tactical approach
+- ownership, modes of software, 
