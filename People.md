@@ -1,2 +1,4 @@
 - Clemens
 - Mathew Siu
+- Amelia Wattenberger
+- James Addison
