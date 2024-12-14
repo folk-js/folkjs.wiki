@@ -1,0 +1,3 @@
+- ↦ (maplet)
+- [Alchemical_Symbols](https://en.wikipedia.org/wiki/Alchemical_Symbols_(Unicode_block))
+  - 🝡
