@@ -2,3 +2,5 @@
 - Mathew Siu
 - Amelia Wattenberger
 - James Addison
+- Alex Warth
+- Lu
