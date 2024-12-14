@@ -1,4 +1,4 @@
-Keeping track of upcoming, new, and old browser standards to us
+Keeping track of upcoming, new, and old browser standards to use
 
 - CSS `attr()`
 - CSS anchor 
