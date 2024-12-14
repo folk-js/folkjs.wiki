@@ -1,6 +1,9 @@
+Keeping track of upcoming, new, and old browser standards to us
+
 - CSS `attr()`
 - CSS anchor 
 - CSS `calc()` divide by units
+- CSS zoom
 - DOM moveBefore
 - [CSS Paint API](https://developer.mozilla.org/en-US/docs/Web/API/CSS_Painting_API)
 - [CSS Houdini API](https://developer.mozilla.org/en-US/docs/Web/API/Houdini_APIs)
