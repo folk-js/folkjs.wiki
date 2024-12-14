@@ -1,15 +1,4 @@
-words: mundane, infrastructural, invisible
-
-- 2d fisheye https://x.com/Wattenberger/status/1857498837331620037
-- hypernav http://ianhenderson.org/hypernav.html
-- hypergraph vis survey paper https://arxiv.org/pdf/2107.13936
-- proximity connections https://x.com/KennedyRichard/status/1824197928040173783
-- Fitts Law https://en.wikipedia.org/wiki/Fitts%27s_law
-
-
-- https://ishoudinireadyyet.com/
-
-need to really really think about mobile, more than just different UI on top of the same canvas
+- need to really really think about mobile, more than just different UI on top of the same canvas
 
 - graph layout
 - fix resizing
