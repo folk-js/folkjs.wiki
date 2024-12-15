@@ -15,3 +15,4 @@ Keeping track of upcoming, new, and old browser standards to use
 - [shaders in plain html with svg filters](https://x.com/shuding_/status/1852823881972597064)
 - view transitions 
 - [Offscreen Canvas](https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas)
+- [Custom attributes for all elements](https://github.com/WICG/webcomponents/issues/1029)
