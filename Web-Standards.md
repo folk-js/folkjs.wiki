@@ -18,7 +18,8 @@ Keeping track of upcoming, new, and old browser standards to use
 - [Custom attributes for all elements](https://github.com/WICG/webcomponents/issues/1029)
 - FileSystemAccessAPI
   - [FileSystemObserver](https://groups.google.com/a/chromium.org/g/blink-dev/c/6oOaFmia2dc/m/aSEbVTABBQAJ)
-- Serializing HTML Range
+- Web annotations and serializing HTML Ranges
   - https://www.w3.org/TR/selectors-states/#RangeSelector_def
   - https://web.hypothes.is/blog/annotation-is-now-a-web-standard/
   - https://github.com/annotation/stam
+  - https://github.com/condenast/atjson
