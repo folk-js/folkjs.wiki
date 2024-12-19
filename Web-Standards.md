@@ -16,3 +16,5 @@ Keeping track of upcoming, new, and old browser standards to use
 - view transitions 
 - [Offscreen Canvas](https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas)
 - [Custom attributes for all elements](https://github.com/WICG/webcomponents/issues/1029)
+- FileSystemAccessAPI
+  - [FileSystemObserver](https://groups.google.com/a/chromium.org/g/blink-dev/c/6oOaFmia2dc/m/aSEbVTABBQAJ)
