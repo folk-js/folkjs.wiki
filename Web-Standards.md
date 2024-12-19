@@ -1,7 +1,7 @@
 Keeping track of upcoming, new, and old browser standards to use
 
 - CSS `attr()`
-- CSS anchor 
+- [CSS anchor](https://webkit.org/blog/16301/webkit-features-in-safari-18-2/#:~:text=Division%20by%20units%20and%20other%20complex%20calculations) 
 - CSS `calc()` divide by units
 - CSS zoom
 - DOM moveBefore
@@ -18,3 +18,7 @@ Keeping track of upcoming, new, and old browser standards to use
 - [Custom attributes for all elements](https://github.com/WICG/webcomponents/issues/1029)
 - FileSystemAccessAPI
   - [FileSystemObserver](https://groups.google.com/a/chromium.org/g/blink-dev/c/6oOaFmia2dc/m/aSEbVTABBQAJ)
+- Serializing HTML Range
+  - https://www.w3.org/TR/selectors-states/#RangeSelector_def
+  - https://web.hypothes.is/blog/annotation-is-now-a-web-standard/
+  - https://github.com/annotation/stam
