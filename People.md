@@ -3,4 +3,5 @@
 - Amelia Wattenberger
 - James Addison
 - Alex Warth
-- Lu
+- Lu Wilson
+- codexeditor
