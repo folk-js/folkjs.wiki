@@ -24,3 +24,4 @@ Keeping track of upcoming, new, and old browser standards to use
   - https://web.hypothes.is/blog/annotation-is-now-a-web-standard/
   - https://github.com/annotation/stam
   - https://github.com/condenast/atjson
+- [Override instance check](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol/hasInstance)
