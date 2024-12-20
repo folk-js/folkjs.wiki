@@ -16,7 +16,6 @@ Keeping track of upcoming, new, and old browser standards to use
 - view transitions 
 - [Offscreen Canvas](https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas)
 - [Device Motion Event](https://developer.mozilla.org/en-US/docs/Web/API/DeviceMotionEvent)
-- [device motion event](https://developer.mozilla.org/en-US/docs/Web/API/DeviceMotionEvent)
 - [Override instance checks](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol/hasInstance)
 - [Custom attributes for all elements](https://github.com/WICG/webcomponents/issues/1029)
 - FileSystemAccessAPI
