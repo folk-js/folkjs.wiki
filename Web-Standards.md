@@ -26,3 +26,8 @@ Keeping track of upcoming, new, and old browser standards to use
   - https://github.com/annotation/stam
   - https://github.com/condenast/atjson
 - [Override instance check](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol/hasInstance)
+- [CSS if()](https://github.com/w3c/csswg-drafts/issues/10064)
+- CSS Containment
+  - CSS content-visibility
+  - CSS container queries
+  - CSS style queries 
