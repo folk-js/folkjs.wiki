@@ -30,4 +30,13 @@ Keeping track of upcoming, new, and old browser standards to use
 - CSS Containment
   - CSS content-visibility
   - CSS container queries
-  - CSS style queries 
+  - CSS style queries
+- [Sensors APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs)
+- [CSS element()](https://developer.mozilla.org/en-US/docs/Web/CSS/element)
+- [Gesture Events (non-standard, safari only)](https://developer.mozilla.org/en-US/docs/Web/API/GestureEvent)
+
+
+
+## Not web standards, but potentially useful
+- [https://github.com/microsoft/markitdown](https://github.com/microsoft/markitdown)
+- [DOM Gestures](https://danburzo.ro/dom-gestures/)
