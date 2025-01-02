@@ -34,7 +34,7 @@ Keeping track of upcoming, new, and old browser standards to use
 - [Sensors APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs)
 - [CSS element()](https://developer.mozilla.org/en-US/docs/Web/CSS/element)
 - [Gesture Events (non-standard, safari only)](https://developer.mozilla.org/en-US/docs/Web/API/GestureEvent)
-
+[Web Speech](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API/Using_the_Web_Speech_API)
 
 
 ## Not web standards, but potentially useful
