@@ -34,9 +34,13 @@ Keeping track of upcoming, new, and old browser standards to use
 - [Sensors APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs)
 - [CSS element()](https://developer.mozilla.org/en-US/docs/Web/CSS/element)
 - [Gesture Events (non-standard, safari only)](https://developer.mozilla.org/en-US/docs/Web/API/GestureEvent)
-[Web Speech](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API/Using_the_Web_Speech_API)
+- [Web Speech API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API/Using_the_Web_Speech_API)
+- [High precision pointer events](https://groups.google.com/a/mozilla.org/g/dev-platform/c/eXuAe5aDsLU/m/_3FLtvLRCAAJ)
+- [touch-action: handwriting;](https://github.com/MicrosoftEdge/MSEdgeExplainers/blob/main/Handwriting/HandwritingIntentCSSValue.md)
 
 
 ## Not web standards, but potentially useful
 - [https://github.com/microsoft/markitdown](https://github.com/microsoft/markitdown)
 - [DOM Gestures](https://danburzo.ro/dom-gestures/)
+- [Relative Animation](https://codepen.io/kvndy/pen/OJKxYvM?editors=1010)
+- [BitTorrent trackers for WebRTC signaling](https://github.com/subins2000/p2pt)
