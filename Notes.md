@@ -9,7 +9,6 @@
 - iframe protocol
   - specific DOM read/write and events
 - multi-modal file system
-- graph layouts
 - hyper-edge layouts
 - shape SVG path and vertices API
   - collision detection
