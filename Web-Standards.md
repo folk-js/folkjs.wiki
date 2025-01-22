@@ -40,7 +40,7 @@ Keeping track of upcoming, new, and old browser standards to use
 - [High precision pointer events](https://groups.google.com/a/mozilla.org/g/dev-platform/c/eXuAe5aDsLU/m/_3FLtvLRCAAJ)
 - [touch-action: handwriting;](https://github.com/MicrosoftEdge/MSEdgeExplainers/blob/main/Handwriting/HandwritingIntentCSSValue.md)
 - [scheduler.yield()](https://developer.mozilla.org/en-US/docs/Web/API/Prioritized_Task_Scheduling_API)
-
+- [iframe portals](https://web.dev/articles/hands-on-portals)
 
 ## Not web standards, but potentially useful
 - [https://github.com/microsoft/markitdown](https://github.com/microsoft/markitdown)
