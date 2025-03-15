@@ -41,6 +41,7 @@ Keeping track of upcoming, new, and old browser standards to use
 - [touch-action: handwriting;](https://github.com/MicrosoftEdge/MSEdgeExplainers/blob/main/Handwriting/HandwritingIntentCSSValue.md)
 - [scheduler.yield()](https://developer.mozilla.org/en-US/docs/Web/API/Prioritized_Task_Scheduling_API)
 - [iframe portals](https://web.dev/articles/hands-on-portals)
+- [EditContext API](https://developer.mozilla.org/en-US/docs/Web/API/EditContext_API)
 
 ## Not web standards, but potentially useful
 - [https://github.com/microsoft/markitdown](https://github.com/microsoft/markitdown)
