@@ -1,1 +1,0 @@
-- The spatial canvas had no inherent stacking?
