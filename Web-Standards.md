@@ -49,3 +49,4 @@ Keeping track of upcoming, new, and old browser standards to use
 - [Relative Animation](https://codepen.io/kvndy/pen/OJKxYvM?editors=1010)
 - [BitTorrent trackers for WebRTC signaling](https://github.com/subins2000/p2pt)
 - [DOM elements to canvas/images](https://github.com/qq15725/modern-screenshot/blob/main/src/create-context.ts#L17)
+- https://github.com/jbuckmccready/CavalierContours?tab=readme-ov-file#summary
